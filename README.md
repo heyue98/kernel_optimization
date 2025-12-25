@@ -1,0 +1,1 @@
+This is a kernel optimization algorithm for large kernel dual-branch polar codes. By running main_kernel_optimization.m, you can screen 2^16 available 4×4 kernels to obtain the best 64 kernels that support low-complexity decoding and achieve optimal polarization performance. The channel capacity variance for the different selected kernels is also plotted.
